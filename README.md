@@ -18,14 +18,15 @@ For the main button interactions, we wanted to explore making the buttons out of
 
 In reflection, there was a lot we could have done differently, and there were some interesting pushes and pulls between the gelatin (a natural insulator), the charcoal (conductive), and the water content (needed to keep it a pourable trace). If we had had more time, we would have workshopped this recipe further to create something more reliable and less temperamental. All told, we are happy with the result and proud of what we did in the three weeks we had.
 
-View the demo here -> [![lamp demo](https://img.youtube.com/vi/5pL5sB6oPgE/0.jpg)](https://www.youtube.com/watch?v=5pL5sB6oPgE)
+View the demo here -> [![lamp demo](https://img.youtube.com/vi/5pL5sB6oPgE/0.jpg)](https://www.youtube.com/watch?v=5pL5sB6oPgE) 
 
-Links to additional videos related to the additional functionality as well as the web page that allows users to set their alarm preference below.. 
+Links to additional videos related to the additional functionality as well as the web page that allows users to set their alarm preference below (these may also be found in the link above).. 
 
 [mmWave sensor](https://drive.google.com/file/d/1Wvi4cHpo4ow_1gBnrQy4IKfqz5vf3Idx/view?usp=sharing)
 
 [alarm demo](https://drive.google.com/file/d/1tUdrwO0bZkdu-X2xVeZPEZPrHoH88vVc/view?usp=sharing)
 
+<img width="240" height="522" alt="Screenshot 2026-12-03 at 11 42 16 PM" src="https://github.com/user-attachments/assets/b51e4769-b5d1-42d4-862d-f1b19ffaee7c" />
 
 
 ## About the product
