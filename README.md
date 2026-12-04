@@ -1,6 +1,6 @@
 # ambient lamp alarm
 
-(a/n: this readme is from wesleyjams, but includes the information found on the google doc my teammates submitted (I try not to stray away from what is written on the rubric!!)
+(a/n: this readme is from wesleyjams, but includes the information found on our google doc for one-stop viewing!)
 
 <img width="1043" height="745" alt="Screenshot 2026-12-03 at 11 32 59 PM" src="https://github.com/user-attachments/assets/3228a175-dc14-463b-a509-79853d6f0f51" />
 
