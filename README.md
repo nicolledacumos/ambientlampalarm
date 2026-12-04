@@ -20,6 +20,11 @@ In reflection, there was a lot we could have done differently, and there were so
 
 View the demo here -> [![lamp demo](https://img.youtube.com/vi/5pL5sB6oPgE/0.jpg)](https://www.youtube.com/watch?v=5pL5sB6oPgE)
 
+Links to additional videos related to the additional functionality as well as the web page that allows users to set their alarm preference below.. 
+
+
+<img width="240" height="522" alt="Screenshot 2026-12-03 at 11 42 16 PM" src="https://github.com/user-attachments/assets/87201df5-a383-4e3b-bab4-9d16e8cd9126" />
+
 
 ## About the product
 
