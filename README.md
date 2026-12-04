@@ -22,9 +22,9 @@ View the demo here -> [![lamp demo](https://img.youtube.com/vi/5pL5sB6oPgE/0.jpg
 
 Links to additional videos related to the additional functionality as well as the web page that allows users to set their alarm preference below (these may also be found in the link above).. 
 
-[mmWave sensor](https://drive.google.com/file/d/1Wvi4cHpo4ow_1gBnrQy4IKfqz5vf3Idx/view?usp=sharing)
+[mmWave sensor](https://drive.google.com/file/d/1vNpfh70mEdgPOIXVI5ZHpKzn0Wo0LVgH/view?usp=sharing)
 
-[alarm demo](https://drive.google.com/file/d/1tUdrwO0bZkdu-X2xVeZPEZPrHoH88vVc/view?usp=sharing)
+[alarm demo](https://drive.google.com/file/d/1dAo1q9YpJi4f7Dw6IyPT57BtL-GrNC7s/view?usp=drive_link)
 
 <img width="240" height="522" alt="Screenshot 2026-12-03 at 11 42 16 PM" src="https://github.com/user-attachments/assets/b51e4769-b5d1-42d4-862d-f1b19ffaee7c" />
 
