@@ -2,7 +2,9 @@
 
 (a/n: this readme is from wesleyjams, but includes the information found on the google doc my teammates submitted (I try not to stray away from what is written on the rubric!!)
 
+<img width="1043" height="745" alt="Screenshot 2026-12-03 at 11 32 59 PM" src="https://github.com/user-attachments/assets/3228a175-dc14-463b-a509-79853d6f0f51" />
 
+<img width="1010" height="711" alt="Screenshot 2026-12-03 at 11 33 58 PM" src="https://github.com/user-attachments/assets/45e26a54-be2c-4783-a4d2-41c1619d3b4e" />
 
 For our final project, we created an interactive lamp and clock that uses conductive charcoal, proximity sensing, LED strips, and an ESP32 to drive the system. The lamp features buttons that use conductive charcoal as capacitive touch sensors, allowing users to turn the lamp on and off, adjust color and brightness, and access the respective web page, which serves as the hub for setting the alarm for the lamp.
 
@@ -15,6 +17,9 @@ One of our challenges after presenting our project pitch was understanding our s
 For the main button interactions, we wanted to explore making the buttons out of a high-capacitance, epoxy-like gelatin. To do this, we found a recipe for an epoxy-like gelatin and sampled two options for increasing its capacitance: a high-salinity recipe and an activated charcoal recipe. After the first round of testing, we found that the high-salinity recipe did not create any capacitance, while the charcoal did (though minimal). Because the samples took one week to dry, we only had one more shot at making a substance with touch capacitance, and it had to dry in the final piece. Since we had established some capacitance, we doubled the amount of ground activated charcoal, poured the new mixture into the piece, and hoped for the best. Fortunately, it was successful.
 
 In reflection, there was a lot we could have done differently, and there were some interesting pushes and pulls between the gelatin (a natural insulator), the charcoal (conductive), and the water content (needed to keep it a pourable trace). If we had had more time, we would have workshopped this recipe further to create something more reliable and less temperamental. All told, we are happy with the result and proud of what we did in the three weeks we had.
+
+View the demo here -> [![lamp demo](https://img.youtube.com/vi/5pL5sB6oPgE/0.jpg)](https://www.youtube.com/watch?v=5pL5sB6oPgE)
+
 
 ## About the product
 
