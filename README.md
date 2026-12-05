@@ -1,6 +1,6 @@
 # ambient lamp alarm
 
-(a/n: this readme is from wesleyjams, but includes the information found on our google doc for one-stop viewing!)
+(a/n: this readme and code is from my groupmate's repo [wesleyjams](https://github.com/wesleyjams/ambient-alarm/tree/main), but includes the information found on our google doc for one-stop viewing!)
 
 <img width="1043" height="745" alt="Screenshot 2026-12-03 at 11 32 59 PM" src="https://github.com/user-attachments/assets/3228a175-dc14-463b-a509-79853d6f0f51" />
 
